@@ -1,0 +1,6 @@
+# html_handling: "none" (wrangler.jsonc) stops Cloudflare auto-redirecting every
+# /page.html URL to /page, which is what we want everywhere else on the site —
+# but it also disables the automatic "/" -> "/index.html" mapping that
+# html_handling normally provides. This rewrite (200 = serve, not redirect)
+# restores just that one case without reintroducing the unwanted stripping.
+/    /index.html    200
