@@ -1,6 +1,21 @@
 {
   "roles": [
     {
+      "id": 44,
+      "role": "Hagen",
+      "opera": "Götterdämmerung",
+      "composer": "Richard Wagner",
+      "venue": "Harztheater",
+      "location": "Halberstadt, Germany",
+      "year": "2027",
+      "type": "opera",
+      "director": "Marco Misgaiski",
+      "conductor": "GMD Johannes Rieger",
+      "status": "upcoming",
+      "featured": true,
+      "description": "Alberich's son and the engineer of Siegfried's downfall, Hagen is Wagner's most calculating villain — courtly on the surface, murderous beneath it. The role sits at the bottom of the bass range and demands an implacable, granite-dark sound, nowhere more exposed than in his solitary night watch at the end of Act I."
+    },
+    {
       "id": 43,
       "role": "Uberto",
       "opera": "La Serva Padrona",
@@ -56,7 +71,7 @@
       "type": "opera",
       "director": "Marco Misgaiski",
       "conductor": "GMD Johannes Rieger",
-      "status": "upcoming",
+      "status": "past",
       "featured": true,
       "description": "Returning to the cursed gold he was robbed of, Alberich in Siegfried is a figure of undiminished malice and bitter cunning — a force of darkness shadowing the hero's journey. The role requires the same relentless vocal power and dramatic ferocity as Das Rheingold, now sharpened by decades of festering resentment."
     },
